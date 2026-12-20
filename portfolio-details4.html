@@ -17,193 +17,86 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Visual Service Studio - Wayne Zheng</title>
+    <title>Visual Service Studio | Wayne Zheng</title>
     <meta
       name="description"
       content="Visual Service Studio project details - A reusable React component package for AI-powered image generation and editing"
     />
-    <meta
-      name="keywords"
-      content="Visual Service Studio, React, TypeScript, AI/ML, DALL-E, Amazon Titan, Wayne Zheng"
-    />
-
-    <!-- Favicon -->
     <link href="assets/img/favicon.png" rel="icon" />
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css?v=10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css?v=21" />
   </head>
 
   <body>
-    <!-- Navigation -->
-    <nav class="nav" aria-label="Main navigation"><div class="nav-container">
-      <a class="nav-brand" href="index.html#home" aria-label="Wayne Zheng home">wz<span>.</span></a>
-    </div></nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <nav class="top" aria-label="Site">
+        <a href="index.html">Wayne Zheng</a>
+        <a href="index.html#projects">Projects</a>
+      </nav>
 
-    <!-- Project Details Section -->
-    <section class="project-details">
-      <div class="container">
-        <div class="project-header">
-          <a href="index.html#projects" class="back-link">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
-              />
-            </svg>
-            Back to Projects
-          </a>
+      <main id="main" class="column prose">
+        <header class="article-head">
           <h1 class="project-title">Visual Service Studio</h1>
-          <p class="project-subtitle">
-            Reusable React component package for AI-powered image generation and
-            editing
-          </p>
+          <p class="dek">Reusable React component package for AI-powered image generation and editing</p>
+          <p class="meta">A private enterprise package, so there is no public source.</p>
+        </header>
+
+        <figure class="wide">
+          <img src="assets/img/portfolio/portfolio-4.png" alt="The Visual Service Studio interface" width="2110" height="1610" />
+        </figure>
+
+        <h2>Overview</h2>
+        <p>
+          An image generation and editing studio, built as a reusable React component package and
+          published to a private npm registry as part of my work at SAP.<label for="n-stack" class="sn-ref"></label><input type="checkbox" id="n-stack" class="sn-toggle" /><span class="sidenote">React, TypeScript, Stable Diffusion, Amazon Titan, DALL-E and npm.</span>
+          It brings together several image models, including Stable Diffusion, Amazon Titan and
+          DALL-E, behind one set of image editing tools.
+        </p>
+
+        <h2>What it does</h2>
+        <ul>
+          <li><strong>Prompt to image.</strong> Generates high-quality images from text descriptions.</li>
+          <li><strong>Backgrounds.</strong> Adds a solid color background, removes the background, or replaces it with a new one.</li>
+          <li><strong>Modular design.</strong> Reusable React components that drop into any application.</li>
+          <li><strong>Several models.</strong> Works with Stable Diffusion, Amazon Titan and DALL-E.</li>
+          <li><strong>Private npm package.</strong> Installed like any other dependency inside the enterprise.</li>
+        </ul>
+
+        <div class="demos">
+          <figure>
+            <img src="assets/img/portfolio/07052024AuroraGenerateNewYorkCity.gif" alt="Generating an image of New York City from a prompt" loading="lazy" width="3424" height="1846" />
+            <figcaption>Prompt to image</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/portfolio/07052024AuroraChangeBackground.gif" alt="Replacing an image's background" loading="lazy" width="1920" height="1080" />
+            <figcaption>Replacing a background</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/portfolio/07052024AuroraSolidColor.gif" alt="Adding a solid color background" loading="lazy" width="3424" height="1846" />
+            <figcaption>Solid color background</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/portfolio/07052024AuroraRemoveBackground.gif" alt="Removing an image's background" loading="lazy" width="3424" height="1846" />
+            <figcaption>Removing a background</figcaption>
+          </figure>
         </div>
 
-        <div class="project-content">
-          <div class="project-showcase">
-            <div class="project-image-main">
-              <img
-                src="assets/img/portfolio/portfolio-4.png"
-                alt="Visual Service Studio Interface"
-              />
-            </div>
-            <div class="project-demos">
-              <div class="demo-grid">
-                <div class="demo-item">
-                  <img
-                    src="assets/img/portfolio/07052024AuroraGenerateNewYorkCity.gif"
-                    alt="Image Generation Demo"
-                    class="demo-gif"
-                  />
-                  <p class="demo-caption">Prompt to Image Generation</p>
-                </div>
-                <div class="demo-item">
-                  <img
-                    src="assets/img/portfolio/07052024AuroraChangeBackground.gif"
-                    alt="Background Change Demo"
-                    class="demo-gif"
-                  />
-                  <p class="demo-caption">Background Replacement</p>
-                </div>
-                <div class="demo-item">
-                  <img
-                    src="assets/img/portfolio/07052024AuroraSolidColor.gif"
-                    alt="Solid Color Background Demo"
-                    class="demo-gif"
-                  />
-                  <p class="demo-caption">Solid Color Background</p>
-                </div>
-                <div class="demo-item">
-                  <img
-                    src="assets/img/portfolio/07052024AuroraRemoveBackground.gif"
-                    alt="Background Removal Demo"
-                    class="demo-gif"
-                  />
-                  <p class="demo-caption">Background Removal</p>
-                </div>
-              </div>
-            </div>
-          </div>
+        <h2>How it’s built</h2>
+        <p>
+          A modular React component library with TypeScript support. It gives developers a simple
+          API for adding image editing to their applications, while the components handle the
+          work of talking to the different AI models.
+        </p>
+      </main>
 
-          <div class="project-info-grid">
-            <div class="project-description">
-              <h2>Project Overview</h2>
-              <p>
-                This project is an advanced image generating and editing studio
-                designed as a reusable React component package, available via
-                the npm private registry as my work project. It integrates
-                various state-of-the-art machine learning models, including
-                Stable Diffusion, Amazon Titan, and DALL-E, to offer a
-                comprehensive suite of image manipulation features.
-              </p>
-
-              <h3>Key Features</h3>
-              <ul class="feature-list">
-                <li>
-                  <strong>Prompt to Image Generation:</strong> Generate
-                  high-quality images from textual descriptions using machine
-                  learning models
-                </li>
-                <li>
-                  <strong>Background Manipulation:</strong> Add solid color
-                  backgrounds, remove backgrounds, or replace with new
-                  backgrounds
-                </li>
-                <li>
-                  <strong>Modular Design:</strong> Reusable React components for
-                  easy integration into any application
-                </li>
-                <li>
-                  <strong>Multiple AI Models:</strong> Integration with Stable
-                  Diffusion, Amazon Titan, and DALL-E
-                </li>
-                <li>
-                  <strong>NPM Package:</strong> Available as a private npm
-                  package for enterprise use
-                </li>
-              </ul>
-
-              <h3>Technical Implementation</h3>
-              <p>
-                Built as a modular React component library with TypeScript
-                support, the package provides a clean API for developers to
-                integrate sophisticated image editing capabilities into their
-                applications. The components handle the complex interactions
-                with various AI models while maintaining a simple, intuitive
-                interface.
-              </p>
-            </div>
-
-            <div class="project-meta">
-              <div class="meta-card">
-                <h3>Project Links</h3>
-                <div class="project-links">
-                  <span class="note">*Private enterprise package</span>
-                  <a href="#" class="project-link-btn disabled">
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                    >
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      />
-                    </svg>
-                    Private NPM Package
-                  </a>
-                </div>
-              </div>
-
-              <div class="meta-card">
-                <h3>Technologies Used</h3>
-                <div class="tech-tags">
-                  <span class="tech-tag">React</span>
-                  <span class="tech-tag">TypeScript</span>
-                  <span class="tech-tag">Stable Diffusion</span>
-                  <span class="tech-tag">Amazon Titan</span>
-                  <span class="tech-tag">DALL-E</span>
-                  <span class="tech-tag">NPM</span>
-                  <span class="tech-tag">AI/ML</span>
-                </div>
-              </div>
-
-              <div class="meta-card">
-                <h3>Project Context</h3>
-                <p>
-                  Developed as part of my work at SAP, this package serves as a
-                  reusable component library for integrating AI-powered image
-                  generation and editing capabilities into enterprise
-                  applications.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Custom JavaScript -->
-    <script type="module" src="js/main.js?v=8"></script>
+      <footer class="foot">
+        <a href="index.html">Wayne Zheng</a>
+        <a href="mailto:jianwei.wayne.zheng@gmail.com">jianwei.wayne.zheng@gmail.com</a>
+      </footer>
+    </div>
+    <script type="module" src="js/main.js?v=15"></script>
   </body>
 </html>

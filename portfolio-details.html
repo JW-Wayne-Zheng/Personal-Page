@@ -17,164 +17,80 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Painting Converter - Wayne Zheng</title>
+    <title>Painting Converter | Wayne Zheng</title>
     <meta
       name="description"
       content="Painting Converter project details - A Flask web application with TensorFlow CycleGAN for image style transfer"
     />
-    <meta
-      name="keywords"
-      content="Painting Converter, Flask, TensorFlow, CycleGAN, Machine Learning, Wayne Zheng"
-    />
-
-    <!-- Favicon -->
     <link href="assets/img/favicon.png" rel="icon" />
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css?v=10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css?v=21" />
   </head>
 
   <body>
-    <!-- Navigation -->
-    <nav class="nav" aria-label="Main navigation"><div class="nav-container">
-      <a class="nav-brand" href="index.html#home" aria-label="Wayne Zheng home">wz<span>.</span></a>
-    </div></nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <nav class="top" aria-label="Site">
+        <a href="index.html">Wayne Zheng</a>
+        <a href="index.html#projects">Projects</a>
+      </nav>
 
-    <!-- Project Details Section -->
-    <section class="project-details">
-      <div class="container">
-        <div class="project-header">
-          <a href="index.html#projects" class="back-link">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
-              />
-            </svg>
-            Back to Projects
-          </a>
+      <main id="main" class="column prose">
+        <header class="article-head">
           <h1 class="project-title">Painting Converter</h1>
-          <p class="project-subtitle">
-            AI-powered image style transfer using TensorFlow CycleGAN
+          <p class="dek">AI-powered image style transfer using TensorFlow CycleGAN</p>
+          <p class="links">
+            <a class="project-link-btn" href="https://flaskgandemo-796743412223.us-east1.run.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+            <a class="project-link-btn" href="https://github.com/JW-Wayne-Zheng/FlaskGANDemo" target="_blank" rel="noopener noreferrer">Source code</a>
           </p>
-        </div>
+        </header>
 
-        <div class="project-content">
-          <div class="project-showcase">
-            <div class="project-image-main">
-              <img
-                src="assets/img/portfolio/portfolio-1.png"
-                alt="Painting Converter Interface"
-              />
-            </div>
-            <div class="project-demo">
-              <img
-                src="assets/img/portfolio/portfolio-details-1.gif"
-                alt="Painting Converter Demo"
-                class="demo-gif"
-              />
-            </div>
-          </div>
+        <figure class="wide">
+          <img src="assets/img/portfolio/portfolio-1.png" alt="A mountain photo, the model in the middle, and the painting it produced" width="2806" height="1580" />
+          <figcaption>A photo goes in, a painting comes out.</figcaption>
+        </figure>
 
-          <div class="project-info-grid">
-            <div class="project-description">
-              <h2>Project Overview</h2>
-              <p>
-                A web application that enables users to upload images and apply
-                painting-style transfers to them. Developed using the Flask
-                Framework and incorporates generator models trained with
-                TensorFlow, following the CycleGAN architecture.
-              </p>
+        <h2>Overview</h2>
+        <p>
+          A web application that lets you upload images and apply painting-style transfers to
+          them. It’s built with the Flask framework and uses generator models trained with
+          TensorFlow, following the CycleGAN architecture.<label for="n-stack" class="sn-ref"></label><input type="checkbox" id="n-stack" class="sn-toggle" /><span class="sidenote">Python, TensorFlow, Flask, CycleGAN and Bootstrap, first deployed on Heroku.</span>
+        </p>
 
-              <h3>Key Features</h3>
-              <ul class="feature-list">
-                <li>Generate painting-style images from uploaded pictures</li>
-                <li>
-                  Classify uploaded images into different categories with
-                  corresponding probabilities
-                </li>
-                <li>View color histogram analysis of uploaded images</li>
-                <li>Real-time image processing with TensorFlow models</li>
-                <li>Responsive web interface with Bootstrap styling</li>
-              </ul>
+        <h2>What it does</h2>
+        <ul>
+          <li>Generates painting-style images from uploaded pictures</li>
+          <li>Classifies uploaded images into categories, with the probability of each</li>
+          <li>Shows a color histogram of each uploaded image</li>
+          <li>Processes images in real time with the TensorFlow models</li>
+          <li>Works on any screen size, with a Bootstrap interface</li>
+        </ul>
 
-              <h3>Technical Implementation</h3>
-              <p>
-                The application uses a CycleGAN (Cycle-Consistent Adversarial
-                Networks) architecture to perform unpaired image-to-image
-                translation. This allows the model to learn mappings between
-                different image domains without requiring paired training data.
-              </p>
-            </div>
+        <h2>How it works</h2>
+        <p>
+          A CycleGAN (cycle-consistent adversarial network) performs unpaired image-to-image
+          translation. It learns to map between two image domains, photos and paintings, without
+          needing matching pairs of each for training.
+        </p>
 
-            <div class="project-meta">
-              <div class="meta-card">
-                <h3>Project Links</h3>
-                <div class="project-links">
-                  <a
-                    href="https://github.com/JW-Wayne-Zheng/FlaskGANDemo"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link-btn"
-                  >
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                    >
-                      <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                      />
-                    </svg>
-                    View Source Code
-                  </a>
-                  <a
-                    href="https://flaskgandemo-796743412223.us-east1.run.app"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link-btn"
-                  >
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                    >
-                      <path
-                        d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"
-                      />
-                    </svg>
-                    Live Demo
-                  </a>
-                </div>
-              </div>
+        <figure class="wide">
+          <img src="assets/img/portfolio/portfolio-details-1.gif" alt="Screen recording of the app converting an uploaded photo" loading="lazy" width="1725" height="916" />
+          <figcaption>The app in use.</figcaption>
+        </figure>
 
-              <div class="meta-card">
-                <h3>Technologies Used</h3>
-                <div class="tech-tags">
-                  <span class="tech-tag">Python</span>
-                  <span class="tech-tag">TensorFlow</span>
-                  <span class="tech-tag">Flask</span>
-                  <span class="tech-tag">CycleGAN</span>
-                  <span class="tech-tag">Machine Learning</span>
-                  <span class="tech-tag">Bootstrap</span>
-                  <span class="tech-tag">Heroku</span>
-                </div>
-              </div>
+        <p>
+          I built it as a machine learning project to explore image-to-image translation with
+          generative adversarial networks.
+        </p>
+      </main>
 
-              <div class="meta-card">
-                <h3>Project Timeline</h3>
-                <p>
-                  Developed as a machine learning project to explore
-                  image-to-image translation techniques using generative
-                  adversarial networks.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Custom JavaScript -->
-    <script type="module" src="js/main.js?v=8"></script>
+      <footer class="foot">
+        <a href="index.html">Wayne Zheng</a>
+        <a href="mailto:jianwei.wayne.zheng@gmail.com">jianwei.wayne.zheng@gmail.com</a>
+      </footer>
+    </div>
+    <script type="module" src="js/main.js?v=15"></script>
   </body>
 </html>

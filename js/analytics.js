@@ -366,6 +366,8 @@ function getSocialMethod(domain) {
 function getPageType() {
     if (document.querySelector('.project-title')) return 'project_detail';
     if (document.querySelector('#projects')) return 'home';
+    if (document.querySelector('.post')) return 'post';
+    if (document.querySelector('#writing-archive')) return 'writing';
     return 'other';
 }
 

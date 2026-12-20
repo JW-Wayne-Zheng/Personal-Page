@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5H200VSVG0"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-5H200VSVG0");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing | Wayne Zheng</title>
+    <meta name="description" content="Notes and essays by Wayne Zheng." />
+    <link href="../assets/img/favicon.png" rel="icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css?v=21" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <nav class="top" aria-label="Site">
+        <a href="../">Wayne Zheng</a>
+        <a href="./" id="nav-writing">Writing</a>
+      </nav>
+
+      <!-- Without ?p= this is the archive; with ?p=slug it shows that post. -->
+      <main id="main" class="column">
+        <header class="article-head">
+          <h1 id="title">Writing</h1>
+          <p class="dek" id="dek">Notes and essays.</p>
+        </header>
+        <div id="body">
+          <ol class="index" id="writing-archive"></ol>
+        </div>
+      </main>
+
+      <footer class="foot">
+        <a href="../">Wayne Zheng</a>
+        <a href="mailto:jianwei.wayne.zheng@gmail.com">jianwei.wayne.zheng@gmail.com</a>
+      </footer>
+    </div>
+
+    <script type="module">
+      import { loadPosts, renderIndex, renderPost, formatDate } from '../js/writing.js?v=3';
+
+      const slug = new URLSearchParams(location.search).get('p');
+      const title = document.getElementById('title');
+      const dek = document.getElementById('dek');
+      const body = document.getElementById('body');
+
+      function notFound(message) {
+        document.title = 'Not found | Wayne Zheng';
+        title.textContent = 'Not found';
+        dek.innerHTML = `${message} <a href="./">See all writing</a>.`;
+        body.replaceChildren();
+      }
+
+      try {
+        if (!slug) {
+          renderIndex(document.getElementById('writing-archive'), await loadPosts(), { summaries: true });
+        } else {
+          // Only files listed in writing/index.json can be opened.
+          const post = (await loadPosts({ drafts: true })).find((p) => p.slug === slug);
+          if (!post) notFound('There is no piece at this address.');
+          else {
+            document.title = `${post.title} | Wayne Zheng`;
+            document.querySelector('meta[name="description"]').content = post.summary || post.title;
+            title.textContent = post.title;
+            dek.className = 'dateline';
+            dek.innerHTML = '';
+            const time = document.createElement('time');
+            time.dateTime = post.date;
+            time.textContent = formatDate(post.date);
+            dek.append(time);
+            if (post.draft) {
+              const note = document.createElement('p');
+              note.className = 'draft-note';
+              note.textContent = 'Draft. Not listed anywhere yet.';
+              dek.after(note);
+            }
+            const article = document.createElement('article');
+            article.className = 'prose post';
+            body.replaceChildren(article);
+            await renderPost(article, post);
+          }
+        }
+      } catch {
+        notFound('This could not be loaded right now.');
+      }
+    </script>
+    <script type="module" src="../js/main.js?v=15"></script>
+  </body>
+</html>
